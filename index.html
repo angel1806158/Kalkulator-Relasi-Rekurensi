@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulator Relasi Rekurensi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Judul Tengah -->
+  <div class="title-box">
+    <h1>Kalkulator Relasi Rekurensi</h1>
+  </div>
+
+  <!-- Flex Container -->
+  <div class="flex-container">
+    <!-- Input Section -->
+    <div class="container input-box" id="inputBox">
+      <h2>Masukkan Data</h2>
+      <label>Formula Rekursi:</label>
+      <input id="formula" placeholder="contoh: an = an-1 + 5">
+
+      <label>Jenis kondisi n:</label>
+      <select id="kondisi">
+        <option value="=">n =</option>
+        <option value=">=">n ≥</option>
+        <option value="<=">n ≤</option>
+        <option value=">">n ></option>
+        <option value="<">n <</option>
+      </select>
+
+      <label>Nilai n awal:</label>
+      <input type="number" id="nStart" value="1">
+
+      <label>Hitung sampai n:</label>
+      <input type="number" id="nEnd" value="5">
+
+      <button onclick="startHitung()">Hitung</button>
+    </div>
+
+    <!-- Output Section -->
+    <div class="container output-box" id="outputBox">
+      <h2>Hasil</h2>
+      <div id="output"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
